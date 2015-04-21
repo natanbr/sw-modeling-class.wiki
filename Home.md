@@ -1,5 +1,6 @@
 # Welcome to the sw-modeling-class wiki!
 
-### Project Links
+## Project Links
 
-Natan And Oshri - https://github.com/natanbr/AndEngine.git
+### AndEngine - _Natan And Oshri_
+https://github.com/natanbr/AndEngine.git
